@@ -1,4 +1,4 @@
-# Morocco Healthcare Optimization
+# Opsigent
 
 [![CI](https://github.com/marouane-ouaomar/morocco-healthcare-optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/marouane-ouaomar/morocco-healthcare-optimization/actions)
 [![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/release/python-3100/)
